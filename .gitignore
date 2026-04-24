@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pth
+*.pt
+data/
+PCB_DATASET/
+.DS_Store
+.vscode/
+.idea/
